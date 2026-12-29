@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>North Star Bakery | Contact</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="contact-page">
+    <header>
+        <h1>Contact North Star Bakery</h1>
+        <p>Send us a question about our bakery or products.</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Our Products</a></li>
+            <li><a href="about.html">About the Bakery</a></li>
+            <li><a href="contact.html" aria-current="page">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Send us a message</h2>
+            <p>Complete the form below. All fields except the phone number are required. This is a demonstration form; messages are not sent to a server.</p>
+
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Your contact information</legend>
+
+                    <p>
+                        <label for="full-name">Full name:</label>
+                        <input type="text" id="full-name" name="full-name" autocomplete="name" required minlength="2">
+                    </p>
+
+                    <p>
+                        <label for="email">Email address:</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
+                    </p>
+
+                    <p>
+                        <label for="phone">Phone number (optional):</label>
+                        <input type="tel" id="phone" name="phone" autocomplete="tel" pattern="[0-9\(\) +.\-]{7,20}" title="Enter a phone number using 7 to 20 digits or common phone punctuation.">
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Your message</legend>
+
+                    <p>
+                        <label for="topic">What is your question about?</label>
+                        <select id="topic" name="topic" required>
+                            <option value="">Choose a topic</option>
+                            <option value="products">Products and availability</option>
+                            <option value="general">General question</option>
+                            <option value="feedback">Feedback</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" rows="6" cols="40" required minlength="10"></textarea>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <button type="submit">Submit message</button>
+                    <button type="reset">Clear form</button>
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 North Star Bakery. All rights reserved.</p>
+        <p><a href="index.html">Return to the homepage</a></p>
+    </footer>
+</body>
+</html>
